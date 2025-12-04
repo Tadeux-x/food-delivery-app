@@ -1,0 +1,10 @@
+/* 1. O @import TEM que ser a primeira coisa */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* 2. Depois vem as diretivas do Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Seus estilos globais */
+body { font-family: 'Inter', sans-serif; }
